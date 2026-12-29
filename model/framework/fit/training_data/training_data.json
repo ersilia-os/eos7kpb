@@ -1,0 +1,299 @@
+{
+  "eos_id": "eos7kpb",
+  "slug": "h3d-virtual-screening-cascade",
+  "task": "Annotation",
+  "subtask": "Activity prediction",
+  "status": "partial",
+  "caveat": "Only the four CYP tables are stored; the H3D tables behind the other ten assays are confidential. A CYP label of 1 is a PubChem active call (about 3 in 10 are weaker than 10 uM) or a ChEMBL IC50 or Ki <= 10 uM. All stored rows trained the model, so they cannot test it.",
+  "licence_note": "The authors compiled the CYP tables from PubChem BioAssay and ChEMBL (CC BY-SA 3.0). The licence recorded is that of the paper; it is copied from the October record and is under review. No licence is recorded for the H3D data, which is not published.",
+  "label_origin": "measured",
+  "negatives": "measured",
+  "training_subset": "full",
+  "data_match": "exact",
+  "endpoints": [
+    {
+      "name": "pf_nf54",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "Measured at the H3D Centre (University of Cape Town). The paper says most of the compounds are proprietary, and gives access to the training data only on request",
+      "confidence": "high",
+      "evidence": "Data availability statement and Supplementary Table 1 of the paper (https://doi.org/10.1038/s41467-023-41512-2).",
+      "note": "As published: P. falciparum NF54 IC50, 3,289 molecules, 21.19% active, cut-off 0.1 uM, chosen by the authors."
+    },
+    {
+      "name": "pf_k1",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "Measured at the H3D Centre (University of Cape Town). The paper says most of the compounds are proprietary, and gives access to the training data only on request",
+      "confidence": "high",
+      "evidence": "Data availability statement and Supplementary Table 1 of the paper (https://doi.org/10.1038/s41467-023-41512-2).",
+      "note": "As published: P. falciparum K1 IC50, 1,425 molecules, 23.58% active, cut-off 0.1 uM, chosen by the authors."
+    },
+    {
+      "name": "mtb",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "Measured at the H3D Centre (University of Cape Town). The paper says most of the compounds are proprietary, and gives access to the training data only on request",
+      "confidence": "high",
+      "evidence": "Data availability statement and Supplementary Table 1 of the paper (https://doi.org/10.1038/s41467-023-41512-2).",
+      "note": "As published: M. tuberculosis H37Rv MIC90, 3,244 molecules, 16.55% active, cut-off 5 uM, chosen by the authors."
+    },
+    {
+      "name": "cho",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "Measured at the H3D Centre (University of Cape Town). The paper says most of the compounds are proprietary, and gives access to the training data only on request",
+      "confidence": "high",
+      "evidence": "Data availability statement and Supplementary Table 1 of the paper (https://doi.org/10.1038/s41467-023-41512-2).",
+      "note": "As published: CHO cell growth IC50, 2,029 molecules, 16.36% active, cut-off 10 uM, chosen by the authors."
+    },
+    {
+      "name": "hepg2",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "Measured at the H3D Centre (University of Cape Town). The paper says most of the compounds are proprietary, and gives access to the training data only on request",
+      "confidence": "high",
+      "evidence": "Data availability statement and Supplementary Table 1 of the paper (https://doi.org/10.1038/s41467-023-41512-2).",
+      "note": "As published: HepG2 cell growth IC50, 1,457 molecules, 40.22% active, cut-off 10 uM, chosen by the authors."
+    },
+    {
+      "name": "clint_h",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "Measured at the H3D Centre (University of Cape Town). The paper says most of the compounds are proprietary, and gives access to the training data only on request",
+      "confidence": "high",
+      "evidence": "Data availability statement and Supplementary Table 1 of the paper (https://doi.org/10.1038/s41467-023-41512-2).",
+      "note": "As published: human microsomal clearance, 1,430 molecules, 51.12% active, cut-off 11.6 ug/min/mg (unit as printed), chosen by the authors."
+    },
+    {
+      "name": "clint_m",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "Measured at the H3D Centre (University of Cape Town). The paper says most of the compounds are proprietary, and gives access to the training data only on request",
+      "confidence": "high",
+      "evidence": "Data availability statement and Supplementary Table 1 of the paper (https://doi.org/10.1038/s41467-023-41512-2).",
+      "note": "As published: mouse microsomal clearance, 1,165 molecules, 61.12% active, cut-off 11.6 ug/min/mg (unit as printed), chosen by the authors."
+    },
+    {
+      "name": "clint_r",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "Measured at the H3D Centre (University of Cape Town). The paper says most of the compounds are proprietary, and gives access to the training data only on request",
+      "confidence": "high",
+      "evidence": "Data availability statement and Supplementary Table 1 of the paper (https://doi.org/10.1038/s41467-023-41512-2).",
+      "note": "As published: rat microsomal clearance, 1,202 molecules, 58.99% active, cut-off 11.6 ug/min/mg (unit as printed), chosen by the authors."
+    },
+    {
+      "name": "caco_2",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "Measured at the H3D Centre (University of Cape Town). The paper says most of the compounds are proprietary, and gives access to the training data only on request",
+      "confidence": "high",
+      "evidence": "Data availability statement and Supplementary Table 1 of the paper (https://doi.org/10.1038/s41467-023-41512-2).",
+      "note": "As published: Caco-2 passive permeability, 134 molecules, 62.69% active, cut-off 10e-6 cm/s (as printed), chosen by the authors."
+    },
+    {
+      "name": "aq_sol",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "Measured at the H3D Centre (University of Cape Town). The paper says most of the compounds are proprietary, and gives access to the training data only on request",
+      "confidence": "high",
+      "evidence": "Data availability statement and Supplementary Table 1 of the paper (https://doi.org/10.1038/s41467-023-41512-2).",
+      "note": "As published: aqueous solubility at pH 7.4, 3,227 molecules, 55.78% active, cut-off 90 uM, chosen by the authors."
+    },
+    {
+      "name": "cyp2c9",
+      "status": "extracted",
+      "file": "data/cyp2c9.csv",
+      "n_rows": 16379,
+      "n_positives": 5690,
+      "label_type": "binarised",
+      "label_rule": "CYP2C9 inhibitor (1) or not (0). PubChem compounds: the active or inactive call of the assay, with no fixed cut. ChEMBL compounds: 1 if IC50 or Ki <= 10 uM, 0 if above, or if the comment is \"Not Active\" or \"No Inhibition\"",
+      "cut_chosen_by": "authors",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/h3d-screening-cascade-models/blob/607938e3dcc0c43a0305fca96d2c9f16d5ce5c71/external_data/cyp_all_cyp2c9.csv",
+      "source_key": "columns smiles and bin_activity",
+      "dataset_url": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license_basis": "paper-license",
+      "confidence": "high",
+      "evidence": "Routing the 16,379 stored molecules through all 236 shipped LightGBM trees gives every leaf count exactly, and the leaf values of the first tree follow from these labels to 6e-8 (0.4 with shuffled labels). Checkpoint: https://github.com/ersilia-os/eos7kpb/blob/05ff77e2988bf7649c80651a0fa5abc0164c0e5c/model/checkpoints/models/cyp_all_cyp2c9.joblib. Row and active counts match Supplementary Table 1 of the paper. Labels: Methods of the paper.",
+      "note": "12,917 rows come from PubChem (AID 1851 and AID 883) and 3,462 from ChEMBL (release not given). All rows trained the final model; the paper tested the CYP models on H3D data, which is not public. 42 rows repeat an earlier structure written differently; 10 of those structures have both labels. The authors left out inconclusive PubChem results and ChEMBL values in other units or types before publishing the file; how many is not known, so n_dropped counts only rows of the published file. Descriptors, for all 14 assay models: Ersilia Compound Embeddings (eos2gw4)."
+    },
+    {
+      "name": "cyp2c19",
+      "status": "extracted",
+      "file": "data/cyp2c19.csv",
+      "n_rows": 15511,
+      "n_positives": 6726,
+      "label_type": "binarised",
+      "label_rule": "CYP2C19 inhibitor (1) or not (0). PubChem compounds: the active or inactive call of the assay, with no fixed cut. ChEMBL compounds: 1 if IC50 or Ki <= 10 uM, 0 if above, or if the comment is \"Not Active\" or \"No Inhibition\"",
+      "cut_chosen_by": "authors",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/h3d-screening-cascade-models/blob/607938e3dcc0c43a0305fca96d2c9f16d5ce5c71/external_data/cyp_all_cyp2c19.csv",
+      "source_key": "columns smiles and bin_activity",
+      "dataset_url": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license_basis": "paper-license",
+      "confidence": "high",
+      "evidence": "The checkpoint stores 15,511 as its number of rows. The shipped XGBoost model, which sampled 78% of the rows for each tree, separates these labels with AUROC 1.000 (0.49 with shuffled labels), and the leaf sizes of its first tree fit the stored molecules (correlation 0.9996). Checkpoint: https://github.com/ersilia-os/eos7kpb/blob/05ff77e2988bf7649c80651a0fa5abc0164c0e5c/model/checkpoints/models/cyp_all_cyp2c19.joblib. Row and active counts match Supplementary Table 1 of the paper (which prints 15,551 rows, but its 43.36% active fits 15,511). Labels: Methods of the paper.",
+      "note": "13,546 rows come from PubChem (AID 1851 and AID 899) and 1,965 from ChEMBL (release not given). All rows trained the final model; the paper tested the CYP models on H3D data, which is not public. 24 rows repeat an earlier structure written differently; 4 of those structures have both labels. The authors left out inconclusive PubChem results and ChEMBL values in other units or types before publishing the file; how many is not known, so n_dropped counts only rows of the published file."
+    },
+    {
+      "name": "cyp3a4",
+      "status": "extracted",
+      "file": "data/cyp3a4.csv",
+      "n_rows": 21810,
+      "n_positives": 9147,
+      "label_type": "binarised",
+      "label_rule": "CYP3A4 inhibitor (1) or not (0). PubChem compounds: the active or inactive call of the assay, with no fixed cut. ChEMBL compounds: 1 if IC50 or Ki <= 10 uM, 0 if above, or if the comment is \"Not Active\" or \"No Inhibition\"",
+      "cut_chosen_by": "authors",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/h3d-screening-cascade-models/blob/607938e3dcc0c43a0305fca96d2c9f16d5ce5c71/external_data/cyp_all_cyp3a4.csv",
+      "source_key": "columns smiles and bin_activity",
+      "dataset_url": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license_basis": "paper-license",
+      "confidence": "high",
+      "evidence": "The checkpoint stores 21,810 as its number of rows. The shipped XGBoost model, which sampled 84% of the rows for each tree, separates these labels with AUROC 1.000 (0.50 with shuffled labels), and the leaf sizes of its first tree fit the stored molecules (correlation 0.9996). Checkpoint: https://github.com/ersilia-os/eos7kpb/blob/05ff77e2988bf7649c80651a0fa5abc0164c0e5c/model/checkpoints/models/cyp_all_cyp3a4.joblib. Row and active counts match Supplementary Table 1 of the paper. Labels: Methods of the paper.",
+      "note": "15,668 rows come from PubChem (AID 1851 and AID 884) and 6,142 from ChEMBL (release not given). All rows trained the final model; the paper tested the CYP models on H3D data, which is not public. 44 rows repeat an earlier structure written differently; 15 of those structures have both labels. The authors left out inconclusive PubChem results and ChEMBL values in other units or types before publishing the file; how many is not known, so n_dropped counts only rows of the published file."
+    },
+    {
+      "name": "cyp2d6",
+      "status": "extracted",
+      "file": "data/cyp2d6.csv",
+      "n_rows": 17812,
+      "n_positives": 4342,
+      "label_type": "binarised",
+      "label_rule": "CYP2D6 inhibitor (1) or not (0). PubChem compounds: the active or inactive call of the assay, with no fixed cut. ChEMBL compounds: 1 if IC50 or Ki <= 10 uM, 0 if above, or if the comment is \"Not Active\" or \"No Inhibition\"",
+      "cut_chosen_by": "authors",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/h3d-screening-cascade-models/blob/607938e3dcc0c43a0305fca96d2c9f16d5ce5c71/external_data/cyp_all_cyp2d6.csv",
+      "source_key": "columns smiles and bin_activity",
+      "dataset_url": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license_basis": "paper-license",
+      "confidence": "high",
+      "evidence": "Routing the 17,812 stored molecules through the first 600 of the 5,046 shipped LightGBM trees gives every leaf count exactly, and the leaf values of the first tree follow from these labels to 1e-7 (0.4 with shuffled labels). Checkpoint: https://github.com/ersilia-os/eos7kpb/blob/05ff77e2988bf7649c80651a0fa5abc0164c0e5c/model/checkpoints/models/cyp_all_cyp2d6.joblib. Row and active counts match Supplementary Table 1 of the paper. Labels: Methods of the paper.",
+      "note": "13,781 rows come from PubChem (AID 1851 and AID 891) and 4,031 from ChEMBL (release not given). All rows trained the final model; the paper tested the CYP models on H3D data, which is not public. 61 rows repeat an earlier structure written differently; 9 of those structures have both labels. The authors left out inconclusive PubChem results and ChEMBL values in other units or types before publishing the file; how many is not known, so n_dropped counts only rows of the published file."
+    },
+    {
+      "name": "pf_nf54_norm",
+      "status": "derived",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the pf_nf54 score within the scores of a ChEMBL reference library; computed from pf_nf54, with no labels of its own",
+      "note": "For all 14 percentile outputs: a quantile transformer (precalculations_quantizer.joblib) places each score within the predictions for the reference library. Those molecules trained no assay model."
+    },
+    {
+      "name": "pf_k1_norm",
+      "status": "derived",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the pf_k1 score within the scores of a ChEMBL reference library; computed from pf_k1, with no labels of its own"
+    },
+    {
+      "name": "mtb_norm",
+      "status": "derived",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the mtb score within the scores of a ChEMBL reference library; computed from mtb, with no labels of its own"
+    },
+    {
+      "name": "cho_norm",
+      "status": "derived",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the cho score within the scores of a ChEMBL reference library; computed from cho, with no labels of its own"
+    },
+    {
+      "name": "hepg2_norm",
+      "status": "derived",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the hepg2 score within the scores of a ChEMBL reference library; computed from hepg2, with no labels of its own"
+    },
+    {
+      "name": "clint_h_norm",
+      "status": "derived",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the clint_h score within the scores of a ChEMBL reference library; computed from clint_h, with no labels of its own"
+    },
+    {
+      "name": "clint_m_norm",
+      "status": "derived",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the clint_m score within the scores of a ChEMBL reference library; computed from clint_m, with no labels of its own"
+    },
+    {
+      "name": "clint_r_norm",
+      "status": "derived",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the clint_r score within the scores of a ChEMBL reference library; computed from clint_r, with no labels of its own"
+    },
+    {
+      "name": "caco_2_norm",
+      "status": "derived",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the caco_2 score within the scores of a ChEMBL reference library; computed from caco_2, with no labels of its own"
+    },
+    {
+      "name": "aq_sol_norm",
+      "status": "derived",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the aq_sol score within the scores of a ChEMBL reference library; computed from aq_sol, with no labels of its own"
+    },
+    {
+      "name": "cyp2c9_norm",
+      "status": "derived",
+      "file": "data/cyp2c9.csv",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the cyp2c9 score within the scores of a ChEMBL reference library; computed from cyp2c9, with no labels of its own",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license_basis": "paper-license"
+    },
+    {
+      "name": "cyp2c19_norm",
+      "status": "derived",
+      "file": "data/cyp2c19.csv",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the cyp2c19 score within the scores of a ChEMBL reference library; computed from cyp2c19, with no labels of its own",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license_basis": "paper-license"
+    },
+    {
+      "name": "cyp3a4_norm",
+      "status": "derived",
+      "file": "data/cyp3a4.csv",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the cyp3a4 score within the scores of a ChEMBL reference library; computed from cyp3a4, with no labels of its own",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license_basis": "paper-license"
+    },
+    {
+      "name": "cyp2d6_norm",
+      "status": "derived",
+      "file": "data/cyp2d6.csv",
+      "reason_code": "derived",
+      "reason": "Percentile (0 to 1) of the cyp2d6 score within the scores of a ChEMBL reference library; computed from cyp2d6, with no labels of its own",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://doi.org/10.1038/s41467-023-41512-2",
+      "data_license_basis": "paper-license"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README, manifest.csv and coverage.csv)",
+    "collected": "October 2026",
+    "converted": "2026-12-28"
+  }
+}
